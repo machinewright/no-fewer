@@ -31,3 +31,5 @@ svg .claimed { fill: none; stroke: #b3261e; stroke-width: 2.5; stroke-dasharray:
 svg .ax { font: 12px var(--sans); fill: var(--muted); text-anchor: middle; }
 .foot { margin-top: 3rem; border-top: 1px solid var(--rule); padding-top: 1rem; }
 @media (max-width: 480px) { body { font-size: 17px; } h1 { font-size: 1.9rem; } th, td { padding: .3rem .35rem; } }
+/* Windows contrast themes recolour HTML text, but not SVG text. */
+@media (forced-colors: active) { svg .ax { fill: CanvasText; } }
